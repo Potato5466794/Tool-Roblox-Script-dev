@@ -1,5 +1,5 @@
--- [[ GENERATED WITH InfernoHub/Scriptify STUDIO PLUGIN ]] --
--- Scriptify Version: 1.0
+-- [[ 由InfernoHub/Scriptify工作室插件生成 ｜ 中文来自Yuxin]] --
+-- 脚本化版本: 1.5 中文
 
 --
 
