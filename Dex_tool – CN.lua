@@ -1064,7 +1064,7 @@ local function main()
       end
     end})
     
-    context:Register("DELETE",{Name = "", IconMap = Explorer.MiscIcons, Icon = "Delete", DisabledIcon = "Delete_Disabled", Shortcut = "Del", OnClick = function()
+    context:Register("DELETE",{Name = "删除", IconMap = Explorer.MiscIcons, Icon = "Delete", DisabledIcon = "Delete_Disabled", Shortcut = "Del", OnClick = function()
       local destroy = game.Destroy
       local sList = selection.List
       for i = 1,#sList do
@@ -1219,7 +1219,7 @@ local function main()
     end})
     
     local OldAnimation
-    context:Register("PLAY_TWEEN",{Name = "Play Tween", IconMap = Explorer.MiscIcons, Icon = "Play", OnClick = function()
+    context:Register("PLAY_TWEEN",{Name = "玩Tween", IconMap = Explorer.MiscIcons, Icon = "Play", OnClick = function()
       local sList = selection.List
       
       for i = 1, #sList do
