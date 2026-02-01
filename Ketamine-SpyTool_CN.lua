@@ -1,5 +1,5 @@
--- [[ 由InfernoHub/Scriptify工作室插件生成 ｜ 中文来自Yuxin]] --
--- 脚本化版本: 1.5 中文
+-- [[ GENERATED WITH InfernoHub/Scriptify STUDIO PLUGIN ]] --
+-- Scriptify Version: 1.0
 
 --
 
@@ -366,51 +366,51 @@ do -- Set properties
     objects["Instance1"]["TextTransparency"] = 0;
 
     objects["Instance2"]["Parent"] = objects["Instance1"];
-    objects["Instance2"]["Name"] = "UI控制";
+    objects["Instance2"]["Name"] = "UIControl";
     objects["Instance2"]["Enabled"] = true;
 
     objects["Instance3"]["Parent"] = objects["Instance2"];
-    objects["Instance3"]["Name"] = "设置";
+    objects["Instance3"]["Name"] = "Settings";
 
     objects["Instance4"]["Parent"] = objects["Instance2"];
-    objects["Instance4"]["Name"] = "共享";
+    objects["Instance4"]["Name"] = "Shared";
 
     objects["Instance5"]["Parent"] = objects["Instance2"];
-    objects["Instance5"]["Name"] = "代码盒子";
+    objects["Instance5"]["Name"] = "CodeBox";
 
     objects["Instance6"]["Parent"] = objects["Instance2"];
     objects["Instance6"]["Name"] = "ToString";
 
     objects["Instance7"]["Parent"] = objects["Instance2"];
-    objects["Instance7"]["Name"] = "挂钩功能";
+    objects["Instance7"]["Name"] = "HookFunction";
 
     objects["Instance8"]["Parent"] = objects["Instance2"];
-    objects["Instance8"]["Name"] = "更新日志";
+    objects["Instance8"]["Name"] = "Changelogs";
 
     objects["Instance9"]["Name"] = "PageControls";
     objects["Instance9"]["Parent"] = objects["Instance2"];
 
     objects["Instance10"]["Parent"] = objects["Instance9"];
-    objects["Instance10"]["Name"] = "设置";
+    objects["Instance10"]["Name"] = "Settings";
 
     objects["Instance11"]["Parent"] = objects["Instance9"];
-    objects["Instance11"]["Name"] = "R Spy";
+    objects["Instance11"]["Name"] = "RSpy";
 
     objects["Instance12"]["Parent"] = objects["Instance9"];
-    objects["Instance12"]["Name"] = "E Spy";
+    objects["Instance12"]["Name"] = "ESpy";
 
     objects["Instance13"]["Parent"] = objects["Instance9"];
-    objects["Instance13"]["Name"] = "HTTP Spy";
+    objects["Instance13"]["Name"] = "HTTPSpy";
 
     objects["Instance14"]["Parent"] = objects["Instance9"];
-    objects["Instance14"]["Name"] = "脚本扫描程序";
+    objects["Instance14"]["Name"] = "ScriptScanner";
 
     objects["Instance15"]["Parent"] = objects["Instance9"];
-    objects["Instance15"]["Name"] = "内存扫描程序";
+    objects["Instance15"]["Name"] = "MemoryScanner";
 
     objects["Instance16"]["Parent"] = objects["Instance9"];
-    objects["Instance16"]["Name"] = "家";
-
+    objects["Instance16"]["Name"] = "Home";
+    
     objects["Instance17"]["AspectRatio"] = 1.899999976158142;
     objects["Instance17"]["Name"] = "UIAspectRatioConstraint";
     objects["Instance17"]["Parent"] = objects["Instance1"];
@@ -1070,7 +1070,7 @@ do -- Set properties
     objects["Instance41"]["BackgroundColor3"] = Color3.new(1, 1, 1);
     objects["Instance41"]["TextColor3"] = Color3.new(1, 1, 1);
     objects["Instance41"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance41"]["Text"] = "UI Settings";
+    objects["Instance41"]["Text"] = "UI 设置";
     objects["Instance41"]["LayoutOrder"] = 0;
     objects["Instance41"]["TextWrapped"] = true;
     objects["Instance41"]["Rotation"] = 0;
@@ -1407,7 +1407,7 @@ do -- Set properties
     objects["Instance53"]["BackgroundColor3"] = Color3.new(1, 1, 1);
     objects["Instance53"]["TextColor3"] = Color3.new(1, 1, 1);
     objects["Instance53"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance53"]["Text"] = "Script scan";
+    objects["Instance53"]["Text"] = "脚本扫描";
     objects["Instance53"]["LayoutOrder"] = 0;
     objects["Instance53"]["TextWrapped"] = true;
     objects["Instance53"]["Rotation"] = 0;
@@ -1517,7 +1517,7 @@ do -- Set properties
     objects["Instance56"]["BackgroundColor3"] = Color3.new(1, 1, 1);
     objects["Instance56"]["TextColor3"] = Color3.new(1, 1, 1);
     objects["Instance56"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance56"]["Text"] = "Remotes";
+    objects["Instance56"]["Text"] = "远程";
     objects["Instance56"]["LayoutOrder"] = 0;
     objects["Instance56"]["TextWrapped"] = true;
     objects["Instance56"]["Rotation"] = 0;
@@ -1854,7 +1854,7 @@ do -- Set properties
     objects["Instance68"]["BackgroundColor3"] = Color3.new(1, 1, 1);
     objects["Instance68"]["TextColor3"] = Color3.new(1, 1, 1);
     objects["Instance68"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance68"]["Text"] = "HTTP reqs";
+    objects["Instance68"]["Text"] = "HTTP请求";
     objects["Instance68"]["LayoutOrder"] = 0;
     objects["Instance68"]["TextWrapped"] = true;
     objects["Instance68"]["Rotation"] = 0;
@@ -1964,7 +1964,7 @@ do -- Set properties
     objects["Instance71"]["BackgroundColor3"] = Color3.new(1, 1, 1);
     objects["Instance71"]["TextColor3"] = Color3.new(1, 1, 1);
     objects["Instance71"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance71"]["Text"] = "Events";
+    objects["Instance71"]["Text"] = "事件";
     objects["Instance71"]["LayoutOrder"] = 0;
     objects["Instance71"]["TextWrapped"] = true;
     objects["Instance71"]["Rotation"] = 0;
@@ -7944,10 +7944,10 @@ local modules do
     modules[objects["Instance8"]] = function()
         local script = objects["Instance8"];
 return {
-    { "1.0", "Ketamine was released as CSpy (Cherry's Spy), having simple settings, remote & event spy." },
-    { "1.1", "CSpy been renamed to Ketamine, added Script scanner & http spy." },
-    { "1.2", "Fixed lags who been caused by Script scanner & improved it's speed, added ability to hook arguments in remote & event spies." },
-    { "1.3", "Added changelogs, fixed http spy error (not fatal) on bad executors, added memory scanner. <b>Now unavailable pages such as memory scanner not visible on unsupported executors.</b>" }
+    { "1.0", "氯胺酮被发布为CSpy（樱桃间谍），具有简单的设置、远程和事件间谍功能." },
+    { "1.1", "CSpy更名为氯胺酮，增加了脚本扫描和http间谍。" },
+    { "1.2", "修复了由脚本扫描程序引起的延迟，提高了其速度，增加了在远程和事件间谍中钩住参数的能力。" },
+    { "1.3", "添加了更改日志，修复了坏执行器上的http间谍错误（不是致命的），添加了内存扫描程序。<b>现在不可用的页面，如内存扫描程序，在不受支持的执行器上不可见。_中文汉化来自Yuxin</b>" }
 }
     end;
 
@@ -7960,7 +7960,7 @@ return function(shared, page)
     local settings = shared.Settings
     
     local codeBox = shared.CodeBox(page.TextBox, shared.UseEnv)
-    codeBox.Text = "Welcome to Ketamine - Event Spy!\n-- Waiting for Bindables --"
+    codeBox.Text = "欢迎使用 原生  - 事件 Spy!\n-- Waiting for Bindables --"
 
     local logExample = page.Logs.Log
     logExample.Parent = page
@@ -12092,30 +12092,30 @@ return function(shared, page)
     end
     
     local clipboard = shared.Clipboard
-    addButton("Copy code to clipboard", function()
+    addButton("将代码复制到剪贴板", function()
         clipboard(codeBox.Text)
     end)
-    addButton("Copy path to clipboard", function()
+    addButton("将路径复制到剪贴板", function()
         if selection[1] then
             clipboard(shared.ToString.ToString(selection[1]))
         end
     end)
-    addButton("Copy args to clipboard", function()
+    addButton("将参数复制到剪贴板", function()
         if selection[1] then
             clipboard(shared.ToString.ToString(selection[3]))
         end
     end)
-    addButton("Copy result to clipboard", function()
+    addButton("将结果复制到剪贴板", function()
         if selection[4] and selection[4][1] then
             clipboard(shared.ToString.ToString(selection[4][1]))
         end
     end)
-    addButton("Copy caller to clipboard", function()
+    addButton("将caller复制到剪贴板", function()
         if selection[5] then
             clipboard(shared.ToString.ToString(selection[5]))
         end
     end)
-    addButton("Run code", function()
+    addButton("运行代码", function()
         if selection[1] then
             if not selection[2] then
                 if selection[1]:IsA("RemoteFunction") then
@@ -12133,18 +12133,18 @@ return function(shared, page)
         end
     end)
 
-    addButton("Block remote [Object]", function()
+    addButton("阻止远程[对象]", function()
         if selection[1] then
             block[selection[1]] = true
         end
     end)
-    addButton("Block remote [Name]", function()
+    addButton("阻止远程[名称]", function()
         if selection[1] then
             block[selection[1].Name] = true
         end
     end)
     
-    addButton("Clear logs", function()
+    addButton("清除记录", function()
         for _, log in logs.From do
             log:Destroy()
         end
@@ -12157,25 +12157,25 @@ return function(shared, page)
         table.clear(logs.To)
     end)
 
-    addButton("Ignore remote [Object]", function()
+    addButton("忽略远程[对象]", function()
         if selection[1] then
             ignore[selection[1]] = true
         end
     end)
-    addButton("Ignore remote [Name]", function()
+    addButton("忽略远程[名称]", function()
         if selection[1] then
             ignore[selection[1].Name] = true
         end
     end)
 
-    addButton("Decompile", function()
+    addButton("反编译", function()
         if selection[5] then
             codeBox.Text = "local script = " .. shared.ToString.ToString(selection[5]) .. "\n" .. getfenv().decompile(selection[5])
         end
     end)
     
     local hooking = shared:AddObject({ false })
-    addButton("Hook args [Object]", function(button)
+    addButton("钩子参数[对象]", function(button)
         if hooking[1] and hooking[1] ~= button.Name then return end
 
         if not hooking[1] and selection[1] then
@@ -12208,7 +12208,7 @@ return function(shared, page)
         end
     end)
     
-    addButton("Hook args [Name]", function(button)
+    addButton("钩子参数[名称]", function(button)
         if hooking[1] and hooking[1] ~= button.Name then return end
         
         if not hooking[1] and selection[1] then
@@ -12241,7 +12241,7 @@ return function(shared, page)
         end
     end)
 
-    addButton("return nil = unhook", pcall)
+    addButton("返回nil=取消挂钩", pcall)
 end
     end;
 
